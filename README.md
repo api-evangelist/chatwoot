@@ -72,7 +72,7 @@ Chatwoot is an open-source customer support and omni-channel messaging platform 
 
 Everything profiled for Chatwoot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chatwoot/](https://apis.io/providers/chatwoot/)** — or go straight to one of the APIs or properties below.
 
-### APIs (40)
+### APIs (41)
 
 - [Chatwoot Client API](https://apis.io/apis/chatwoot/client-api/) — The Client API is designed for building custom messaging interfaces for end users. Authenticates using inbox identifiers and contact identifiers rather than…
 - [Chatwoot Platform API](https://apis.io/apis/chatwoot/platform-api/) — The Platform API is used to manage Chatwoot installations at the super admin level, including managing accounts, users, and installation-wide settings.…
@@ -114,16 +114,17 @@ Everything profiled for Chatwoot is published on APIs.io rather than in this rep
 - [Chatwoot Platform Accounts API](https://apis.io/apis/chatwoot/chatwoot-platform-accounts-api/) — Platform API - super-admin account management.
 - [Chatwoot Platform Agent Bots API](https://apis.io/apis/chatwoot/chatwoot-platform-agent-bots-api/) — Platform API - super-admin agent bot management.
 - [Chatwoot Platform Users API](https://apis.io/apis/chatwoot/chatwoot-platform-users-api/) — Platform API - super-admin user management.
+- [Chatwoot Campaigns API](https://apis.io/apis/chatwoot/chatwoot-campaigns-api/) — Create, schedule, and manage campaigns. Requires an account administrator and API access enabled for the account.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/chatwoot/](https://apis.io/graphqls/chatwoot/chatwoot-graphql/)
+- [Chatwoot Webhooks](https://apis.io/asyncapis/chatwoot/chatwoot-webhooks/)
 
 #### MCP servers (1)
 
@@ -137,7 +138,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Chatwoot Agentic Access](https://apis.io/agentic-access/chatwoot/chatwoot-agentic-access/)
 
-#### JSON Schema (16)
+#### JSON Schema (96)
 
 The data models the API reads and writes.
 
@@ -147,16 +148,26 @@ The data models the API reads and writes.
 - [Automation Rule](https://apis.io/schemas/chatwoot/automation_rule/)
 - [Canned Response](https://apis.io/schemas/chatwoot/canned_response/)
 - [Category](https://apis.io/schemas/chatwoot/category/)
-- [Contact](https://apis.io/schemas/chatwoot/contact/)
-- [Conversation](https://apis.io/schemas/chatwoot/conversation/)
-- [Custom Attribute](https://apis.io/schemas/chatwoot/custom_attribute/)
-- [Inbox](https://apis.io/schemas/chatwoot/inbox/)
-- [Label](https://apis.io/schemas/chatwoot/label/)
-- [Message](https://apis.io/schemas/chatwoot/message/)
-- [Portal](https://apis.io/schemas/chatwoot/portal/)
-- [Team](https://apis.io/schemas/chatwoot/team/)
-- [User](https://apis.io/schemas/chatwoot/user/)
-- [Webhook](https://apis.io/schemas/chatwoot/webhook/)
+- [account_branded_email_layout_payload](https://apis.io/schemas/chatwoot/chatwoot-account-branded-email-layout-payload/)
+- [account_create_update_payload](https://apis.io/schemas/chatwoot/chatwoot-account-create-update-payload/)
+- [account_detail](https://apis.io/schemas/chatwoot/chatwoot-account-detail/)
+- [account_show_response](https://apis.io/schemas/chatwoot/chatwoot-account-show-response/)
+- [account_update_payload](https://apis.io/schemas/chatwoot/chatwoot-account-update-payload/)
+- [account_user](https://apis.io/schemas/chatwoot/chatwoot-account-user/)
+- [account_user_create_update_payload](https://apis.io/schemas/chatwoot/chatwoot-account-user-create-update-payload/)
+- [agent](https://apis.io/schemas/chatwoot/chatwoot-agent/)
+- [agent_bot](https://apis.io/schemas/chatwoot/chatwoot-agent-bot/)
+- [agent_bot_create_update_payload](https://apis.io/schemas/chatwoot/chatwoot-agent-bot-create-update-payload/)
+- [agent_create_payload](https://apis.io/schemas/chatwoot/chatwoot-agent-create-payload/)
+- [agent_summary](https://apis.io/schemas/chatwoot/chatwoot-agent-summary/)
+- [agent_update_payload](https://apis.io/schemas/chatwoot/chatwoot-agent-update-payload/)
+- [article](https://apis.io/schemas/chatwoot/chatwoot-article/)
+- [article_create_update_payload](https://apis.io/schemas/chatwoot/chatwoot-article-create-update-payload/)
+- [audit_log](https://apis.io/schemas/chatwoot/chatwoot-audit-log/)
+- [automation_rule](https://apis.io/schemas/chatwoot/chatwoot-automation-rule/)
+- [automation_rule_create_update_payload](https://apis.io/schemas/chatwoot/chatwoot-automation-rule-create-update-payload/)
+- [campaign](https://apis.io/schemas/chatwoot/chatwoot-campaign/)
+- …and 71 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -211,18 +222,51 @@ Postman and Open Collection request collections.
 - [Chatwoot Account AgentBots Help Center API](https://apis.io/collections/chatwoot/open-chatwoot-help-center-api/)
 - …and 14 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (39)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Chatwoot Account Agentbots Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-account-agentbots-api-phrasing-overlay/)
+- [Chatwoot Account Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-account-api-phrasing-overlay/)
+- [Chatwoot Account Users Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-account-users-api-phrasing-overlay/)
+- [Chatwoot Accounts Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-accounts-api-phrasing-overlay/)
+- [Chatwoot Agentbots Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-agentbots-api-phrasing-overlay/)
+- [Chatwoot Agents Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-agents-api-phrasing-overlay/)
+- [Chatwoot Audit Logs Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-audit-logs-api-phrasing-overlay/)
+- [Chatwoot Automation Rule Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-automation-rule-api-phrasing-overlay/)
+- [Chatwoot Automation Rules Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-automation-rules-api-phrasing-overlay/)
+- [Chatwoot Campaigns Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-campaigns-api-phrasing-overlay/)
+- [Chatwoot Canned Responses Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-canned-responses-api-phrasing-overlay/)
+- [Chatwoot Client Contacts Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-client-contacts-api-phrasing-overlay/)
+- [Chatwoot Client Conversations Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-client-conversations-api-phrasing-overlay/)
+- [Chatwoot Client Messages Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-client-messages-api-phrasing-overlay/)
+- [Chatwoot Contact Labels Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-contact-labels-api-phrasing-overlay/)
+- [Chatwoot Contacts Api Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-contacts-api-api-phrasing-overlay/)
+- [Chatwoot Contacts Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-contacts-api-phrasing-overlay/)
+- [Chatwoot Conversation Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-conversation-api-phrasing-overlay/)
+- [Chatwoot Conversation Assignments Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-conversation-assignments-api-phrasing-overlay/)
+- [Chatwoot Conversations Api Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-conversations-api-api-phrasing-overlay/)
+- [Chatwoot Conversations Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-conversations-api-phrasing-overlay/)
+- [Chatwoot Csat Survey Page Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-csat-survey-page-api-phrasing-overlay/)
+- [Chatwoot Custom Attributes Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-custom-attributes-api-phrasing-overlay/)
+- [Chatwoot Custom Filters Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-custom-filters-api-phrasing-overlay/)
+- [Chatwoot Help Center Api Phrasing Overlay](https://apis.io/overlays/chatwoot/chatwoot-help-center-api-phrasing-overlay/)
+- …and 14 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Chatwoot — jsonschema rules](https://apis.io/rules/chatwoot/chatwoot-jsonschema-spectral-rules/)
+- [Chatwoot API Rules](https://apis.io/rules/chatwoot/chatwoot-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Chatwoot Authentication](https://apis.io/security/chatwoot/chatwoot-authentication/)
 - [Chatwoot Domain Security](https://apis.io/security/chatwoot/chatwoot-domain-security/)
+- [Chatwoot Trust Center](https://apis.io/security/chatwoot/chatwoot-trust-center/)
 
 #### Plans and pricing (2)
 
@@ -249,25 +293,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.chatwoot.com/)
 - [Documentation](https://developers.chatwoot.com/)
+- [Getting started](https://developers.chatwoot.com/self-hosted/configuration/multi-factor-authentication)
 - [Pricing](https://www.chatwoot.com/pricing/)
+- [Sign up](https://app.chatwoot.com/app/auth/signup?utm_source=navbar-link)
+- [Support](https://www.chatwoot.com/help-center)
+- [Changelog](https://www.chatwoot.com/changelog)
 - [Blog](https://www.chatwoot.com/blog/)
+- [Security](https://www.chatwoot.com/security)
+- [Compliance](https://www.chatwoot.com/security)
+- [Terms of service](https://www.chatwoot.com/terms-of-service)
+- [Privacy policy](https://www.chatwoot.com/privacy-policy)
 - [GitHub](https://github.com/chatwoot)
 - [Status](https://status.chatwoot.com/)
 
 ## API Evangelist rating
 
-**Kin Score 41.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 59.0 |
+| Discoverability | 80.0 |
+| Contract quality | 70.2 |
 | Contract governance | 9.8 |
-| Operational transparency | 42.1 |
+| Operational transparency | 45.2 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 42.1 |
+| Access clarity | 40.4 |
 
-**Agent readiness 30.6** — agent-ready
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -292,8 +344,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chatwoot/](https://apis.io/providers/chatwoot/).
 
